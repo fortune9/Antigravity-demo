@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroText | AI OCR</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="glass-container">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-brain"></i>
+                <h1>NeuroText</h1>
+            </div>
+            <p class="subtitle">Deep Learning Optical Character Recognition</p>
+        </header>
+
+        <div class="app-grid">
+            <!-- Input Section -->
+            <section class="input-section">
+                <div class="upload-zone" id="uploadZone">
+                    <input type="file" id="fileInput" accept="image/*" hidden>
+                    <div class="upload-content">
+                        <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+                        <h3>Drop Image Here</h3>
+                        <p>or <span class="highlight">click to browse</span></p>
+                        <p class="sub-text">Supports JPG, PNG • Ctrl+V to Paste</p>
+                    </div>
+                    <div class="image-preview" id="imagePreview">
+                        <img id="previewImg" src="" alt="Preview">
+                        <button class="remove-btn" id="removeBtn"><i class="fa-solid fa-xmark"></i></button>
+                    </div>
+                </div>
+                <button id="processBtn" class="primary-btn" disabled>
+                    <span class="btn-text">Extract Text</span>
+                    <span class="loader"></span>
+                </button>
+            </section>
+
+            <!-- Output Section -->
+            <section class="output-section">
+                <div class="output-header">
+                    <h2>Recognized Text</h2>
+                    <div class="actions">
+                        <button class="icon-btn" id="copyBtn" title="Copy to Clipboard"><i class="fa-regular fa-copy"></i></button>
+                        <button class="icon-btn" id="saveBtn" title="Download as File"><i class="fa-solid fa-download"></i></button>
+                    </div>
+                </div>
+                <div class="textarea-wrapper">
+                    <textarea id="resultText" placeholder="Extracted text will appear here..." spellcheck="false"></textarea>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

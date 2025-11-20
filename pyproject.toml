@@ -1,0 +1,25 @@
+[project]
+name = "ocr-app"
+version = "0.1.0"
+description = "Deep Learning OCR Web App"
+authors = [
+    {name = "Antigravity", email = "antigravity@example.com"},
+]
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+    "easyocr",
+    "numpy",
+    "Pillow",
+    "jinja2",
+]
+requires-python = ">=3.11"
+
+[tool.black]
+line-length = 88
+target-version = ['py311']
+
+[tool.flake8]
+max-line-length = 88
+extend-ignore = "E203"
